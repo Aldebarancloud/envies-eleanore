@@ -1,0 +1,16 @@
+{
+  "name": "les-envies-d-eleanore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site familial SharePoint « Les envies d'Eléanore » : extension JS + noyau SPFx compilé, build, tests et documentation.",
+  "scripts": {
+    "build": "node build/build.js",
+    "check": "node build/build.js --check",
+    "pretest": "node build/build.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63"
+  }
+}

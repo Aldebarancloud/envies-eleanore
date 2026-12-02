@@ -1,0 +1,6 @@
+{
+  "domaine": "exemple.fr",
+  "sites": [
+    { "nom": "eleanore", "sousDomaine": "envies", "cible": "https://contoso.sharepoint.com/sites/ListeCadeaux/SitePages/Envies-Eleanore.aspx?env=WebView", "actif": true }
+  ]
+}

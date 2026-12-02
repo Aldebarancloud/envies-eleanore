@@ -1,0 +1,19 @@
+node_modules
+test-results/
+playwright-report/
+/tmp/
+# Jamais dans le dépôt : voix et vidéos des tutos (médias personnels)
+*.m4a
+*.wav
+*.mp4
+!test/harness/media/*.m4a
+!test/harness/media/*.mp4
+# Jamais dans le dépôt (public) : adresses réelles du site et de l'infrastructure
+config/site.json
+infra/azure/sites.json
+# Construit par npm run build (le bundle contient les adresses réelles)
+dist/
+# Package SPFx installé (contient l'adresse du site) : catalogue d'applications du tenant
+spfx/*.sppkg
+spfx/package-extrait/
+redirections/
